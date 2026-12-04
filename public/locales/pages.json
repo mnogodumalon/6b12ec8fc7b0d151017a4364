@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Alle Schichten sind besetzt, die Warteliste ist leer.": "All shifts are filled, the waitlist is empty.",
+      "Alle Schichten zeigen": "Show all shifts",
+      "Als Nächstes: {0} am {1} — noch {2} Plätze frei.": "Next up: {0} on {1} — {2} spots still available.",
+      "Anmelden": "Sign up",
+      "Auf der Warteliste": "On waitlist",
+      "Belegung je Schicht": "Occupancy by shift",
+      "Betroffene Schichten zeigen": "Show affected shifts",
+      "Fest dabei": "Confirmed",
+      "Für Schicht anmelden": "Sign up for shift",
+      "Lege die erste Schicht für das Sommerfest an.": "Create the first shift for the summer party.",
+      "Nachrücken": "Move up",
+      "Neueste Anmeldungen": "Latest sign-ups",
+      "Niemand auf der Warteliste.": "Nobody on the waitlist.",
+      "Noch keine Anmeldungen — teile den Anmelde-Link.": "No sign-ups yet — share the sign-up link.",
+      "Noch keine Schichten angelegt.": "No shifts created yet.",
+      "Offene Helferplätze": "Open helper spots",
+      "Parkplätze vergeben": "Parking spaces assigned",
+      "Parkplätze {0}/{1}": "Parking {0}/{1}",
+      "Schicht anlegen": "Create shift",
+      "Sommerfest-Helfer": "Summer Party Helpers",
+      "Warteliste": "Waitlist",
+      "Zur Anmeldung": "Go to sign-up",
+      "{0} Plätze frei": "{0} spots available",
+      "{0} auf der Warteliste": "{0} on waitlist",
+      "{0} von {1} Helfern": "{0} of {1} helpers",
+      "{0} warten auf einen Platz — {1} auf der Warteliste.": "{0} waiting for a spot — {1} on the waitlist.",
+      "Öffnen": "Open",
+      "— mehr Parkplatzwünsche als Parkplätze am Platz.": "— more parking requests than parking spaces on site."
+    }
+  },
+  "v": 1
+}
