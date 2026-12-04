@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "helfer-anmelden",
+      "component": "designed/HelferAnmelden",
+      "title": "Helfer anmelden",
+      "endpoints": [
+        {
+          "entity": "schichten",
+          "op": "list",
+          "fields": [
+            "bezeichnung",
+            "beginn",
+            "ende",
+            "benoetigte_helfer",
+            "verfuegbare_parkplaetze"
+          ],
+          "scope": "r.v_beginn >= now()",
+          "scope_description": "Beginn ab heute"
+        },
+        {
+          "entity": "helferanmeldungen",
+          "op": "list",
+          "fields": [
+            "schicht",
+            "status",
+            "parkplatz_erhalten"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "helferanmeldungen",
+          "op": "create",
+          "fields": [
+            "schicht",
+            "fruehere_anmeldung",
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt",
+            "anmeldekennung"
+          ],
+          "typed": [
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt"
+          ]
+        }
+      ]
+    }
+  ]
+}
